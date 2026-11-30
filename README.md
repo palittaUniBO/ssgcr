@@ -12,7 +12,7 @@ D. Palitta, C. E. Powell, V. Simoncini,
 A class of low-rank short recurrences for nonsymmetric linear matrix equations. 
 Accepted for publication in the SIAM Journal on Scientific Computing, November 2026. ArXiv: 2605.01276.
 
-The software can be used to reproduce some of the numerical experiments conducted in the manuscript mentioned above. 
+The software can be used to reproduce some of the numerical experiments described in this manuscript. 
 
 Please acknowledge our work by citing the above manuscript whenever you use the software provided here in your research.
 
