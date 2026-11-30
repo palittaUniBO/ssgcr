@@ -10,7 +10,7 @@ This software package includes the subspace generalized conjugate residual metho
 
 D. Palitta, C. E. Powell, V. Simoncini, 
 A class of low-rank short recurrences for nonsymmetric linear matrix equations 
-Accepted for publication in SISC, November 2026. ArXiv: 2605.01276.
+Accepted for publication in the SIAM Journal on Scientific Computing, November 2026. ArXiv: 2605.01276.
 
 This software is intended to reproduce some the numerical experiments illustrated in the manuscript mentioned above. The software has been developed by using MATLAB, version 2022b.
 
