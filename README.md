@@ -6,11 +6,14 @@ Copyright by Davide Palitta (University of Bologna), Catherine E. Powell (Univer
 
 This software package has been developed using MATLAB, version 2022b. It is licensed under GPLv3 or later. See LICENSE for details. 
 
-The package includes code for the subspace generalized conjugate residual method and the subspace minimal residual method for linear matrix equations developed and analysed in the manuscript:
+The package includes code for solving linear matrix equations using the <b> subspace generalized conjugate residual method </b> and the <b> subspace minimal residual method </b> developed and analysed in:
 
-D. Palitta, C. E. Powell, V. Simoncini, 
+<UL>
+<LI> D. Palitta, C. E. Powell, V. Simoncini, 
 A class of low-rank short recurrences for nonsymmetric linear matrix equations. 
 Accepted for publication in the SIAM Journal on Scientific Computing, November 2026. <a href = " https://arxiv.org/pdf/2605.01276> ArXiv preprint 2605.01276 </a>.
+</LI>
+<UL>
 
 The software can be used to reproduce some of the numerical experiments described in this manuscript. 
 
