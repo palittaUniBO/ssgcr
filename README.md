@@ -18,8 +18,8 @@ Accepted for publication in the SIAM Journal on Scientific Computing, November 2
 The software can be used to reproduce some of the numerical experiments described in this manuscript. 
 
 <UL>
-<LI> To reproduce the results in Table 2 for the <b> convection-diffusion </b> problem, simply run the script <b> Test7_1_Conv_Diffusion2D.m </b>
-<LI> To reproduce the results in lines 3 and 5 of Table 4 for the <b> stochastic Galerkin </b> problem (i.e., the cases with nq=462 and nq=2002), run the script <b> Test8_4_Stoch_Galerkin.m </b> </LI>
+<LI> To reproduce the results in Section 7.1 in Table 2 for the <b> convection-diffusion </b> problem, simply run the script <b> Test7_1_Conv_Diffusion2D.m </b>
+<LI> To reproduce the results in lines 3 and 5 of Table 4 in Section 8.4 for the <b> stochastic Galerkin </b> problem (i.e., the cases with nq=462 and nq=2002), run the script <b> Test8_4_Stoch_Galerkin.m </b> </LI>
 
 </UL>
 
