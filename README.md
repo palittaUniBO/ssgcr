@@ -10,7 +10,7 @@ The package includes code for the subspace generalized conjugate residual method
 
 D. Palitta, C. E. Powell, V. Simoncini, 
 A class of low-rank short recurrences for nonsymmetric linear matrix equations. 
-Accepted for publication in the SIAM Journal on Scientific Computing, November 2026. ArXiv: 2605.01276.
+Accepted for publication in the SIAM Journal on Scientific Computing, November 2026. <a href = " https://arxiv.org/pdf/2605.01276> ArXiv preprint 2605.01276 </a>.
 
 The software can be used to reproduce some of the numerical experiments described in this manuscript. 
 
