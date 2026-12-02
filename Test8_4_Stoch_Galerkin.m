@@ -1,8 +1,13 @@
-% Script related to the numerical experiment in section 8.4 - Test Problem 1 (Table 4) of
+% Script related to the numerical experiment reported in section 8.4 - Test Problem 1
+% (Table 4) of
 %
 % A class of low-rank short recurrences for nonsymmetric linear matrix equations
 % D. Palitta, C. E. Powell, V. Simoncini
 % Accepted for publication in SIAM Journal on Scientific Computing (Nov. 2026).
+%
+% Two data files are provided for two specific choices of discretisation.
+% After loading the appropriate .mat file for the chosen discretisaton size, 
+% the script calls the main solver ssgcr.m
 % -------------------------------------------------------------------------
 %
 % Copyright (c): D. Palitta, C. E. Powell, V. Simoncini, November 2026.
@@ -42,12 +47,13 @@ PREC{1,2}=speye(size(OP{2,1}));
 PREC{3,2}=size(A{1},1);
 PREC{3,1}=size(B,1);
 nb=PREC{3,1}; na=PREC{3,2};
-A0_approx=spdiags(diag(A{1}),0,na,na); % using diag(A0) - NOT full A0.
-S0_approx=B/A0_approx*B';              % using diag(A0) - NOT full S0.
-prec.fun= @(Rkl,Rkc,Rkr)prec_oneterm_diff(Rkl,Rkc,Rkr,A0_approx,B,S0_approx); %constrain prec
+A0_approx=spdiags(diag(A{1}),0,na,na); % using diag(A0) 
+S0_approx=B/A0_approx*B';              % using diag(A0) 
+prec.fun= @(Rkl,Rkc,Rkr)prec_oneterm_diff(Rkl,Rkc,Rkr,A0_approx,B,S0_approx); 
 
 fprintf('M=%d, nh=%d, nq=%d\n',p-1,size(K{1},1),size(G{1},1))
-% Other SSCR inputs
+
+% Other SSCR inputs - change as needed
 tol=1e-6;
 itmax=20;
 toltrank=1e-8;
