@@ -15,7 +15,13 @@ Accepted for publication in the SIAM Journal on Scientific Computing, November 2
   <a href="https://arxiv.org/pdf/2605.01276"> ArXiv preprint 2605.01276</a>.
 </UL>
 
-The software can be used to reproduce some of the numerical experiments described in this manuscript. 
+The software can be used to reproduce some of the numerical experiments described in this manuscript. In particular
+
+<UL>
+<LI> To reproduce the results in Table 2 for the <b> convection-diffusion </b> problem, simply run the script <b> Test7_1_Conv_Diffusion2D.m </b>
+<LI> To reproduce the results in lines 3 and 5 of Table 4 for the <b> stochastic Galerkin </b> problem (i.e., the cases with nq=462 and nq=2002), run the script <b> Test8_4_Stoch_Galerkin.m </b> </LI>
+
+</UL>
 
 Please acknowledge our work by citing the above manuscript whenever you use the software provided here in your own research.
 
