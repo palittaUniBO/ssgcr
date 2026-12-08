@@ -6,6 +6,8 @@ Copyright by Davide Palitta (University of Bologna), Catherine E. Powell (Univer
 
 This software package has been developed using MATLAB, version 2022b. It is licensed under GPLv3 or later. See LICENSE for details. 
 
+<b> Content </b> 
+
 The package includes code for solving linear matrix equations using the <b> subspace generalized conjugate residual method </b> and the <b> subspace minimal residual method </b> developed and analysed in:
 
 <UL>
@@ -37,5 +39,7 @@ To run the code, the following MATLAB toolboxes are also required:
 <b> Citing Our Work </b> 
 
 Please acknowledge our work by citing the above manuscript whenever you use the software provided here in your own research.
+
+<b> Disclaimer </b> 
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
