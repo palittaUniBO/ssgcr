@@ -15,7 +15,9 @@ Accepted for publication in the SIAM Journal on Scientific Computing, November 2
   <a href="https://arxiv.org/pdf/2605.01276"> ArXiv preprint 2605.01276</a>.
 </UL>
 
-The software can be used to reproduce some of the numerical experiments described in this manuscript. 
+The software can be used to reproduce some of the numerical experiments described in this manuscript.  
+
+First, download the code (as one .zip file). Unpack the .zip file to produce the folder sscr-main. In MATLAB, navigate to this folder. Then
 
 <UL>
 <LI> To reproduce the results in Section 7.1 in Table 2 for the <b> convection-diffusion </b> problem, simply run the script <b> Test7_1_Conv_Diffusion2D.m </b>
